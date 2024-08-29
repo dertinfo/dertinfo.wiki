@@ -11,6 +11,11 @@ The following are the secrets used in the application which we will rotate regul
 ### DertInfo - API
 
 - Images Storage Account Access Key - To allow the API to write original images to the storage account. 
-- SQL Server Connection String - To allow the API to connect to SQL Server
+- SQL Server Username - The user to access the SQL DB
+- SQL Server Password - The password for the SQL Server User
+- SQL Server ServerName - The name of the SQL Server. (e.g. localhost:44100)
+- SQL Server Database Name - The name of the database (e.g. DertInfoDb)
 - Send Grid API Key - To allow the sending of emails via [Twilio SendGrid](https://sendgrid.com/)
 - Auth 0 Management Client Secret - to allow the API to update user information at [Auth0](https://auth0.com/)
+
+
