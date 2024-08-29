@@ -73,4 +73,6 @@ Select to "Rotate Secret"
 
 Once the secret is rotated scroll back to the top. Copy the secret and enter it into keyvault. 
 
+** You must save changes else the new token doesn't apply. 
+
 *The API will need to be restarted to pick up the changes. 
