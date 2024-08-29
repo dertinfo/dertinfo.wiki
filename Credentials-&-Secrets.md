@@ -42,3 +42,5 @@ ALTER ROLE db_datawriter ADD MEMBER your_user_name;
 ## Run against Server (master) as admin (sa)
 ALTER LOGIN your_login_name WITH PASSWORD = 'new_password';
 ```
+
+Once you have either created the new user or changed the password update the details in key vault. 
