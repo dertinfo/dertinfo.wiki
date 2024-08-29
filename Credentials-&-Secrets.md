@@ -23,6 +23,8 @@ The following are the secrets used in the application which we will rotate regul
 
 # Rotating Secrets (Staging & Production)
 
+## Database Credentials
+
 To switch out the user for the database then we need to connect to the database using the admin credentials
 Proceed to execute the following on the database server to setup the new user. 
 Once complete we can update the values in key vault. 
@@ -42,5 +44,14 @@ ALTER ROLE db_datawriter ADD MEMBER your_user_name;
 ## Run against Server (master) as admin (sa)
 ALTER LOGIN your_login_name WITH PASSWORD = 'new_password';
 ```
+Once you have either created the new user or changed the password update the details in key vault. In the event of compromised credentials ensure that the user that is compromised is deleted if the password is not changed. 
 
-Once you have either created the new user or changed the password update the details in key vault. 
+*The API must be restarted to get the new credentials*
+
+## Images Storage Account
+
+In order to change the key that accesses the storage account then we simply need to go to the images account. Rotate the primary key and update the secret in key vault. 
+
+*It is possible that we could take an approach that results in less downtime or restarts of the API but at this time we need a restart of the API to pick up new configuration as we do not have the update mechanism for checking configuration updates enabled. 
+
+*The API must be restarted to get the new credentials*
