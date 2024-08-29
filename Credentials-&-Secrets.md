@@ -55,3 +55,22 @@ In order to change the key that accesses the storage account then we simply need
 *It is possible that we could take an approach that results in less downtime or restarts of the API but at this time we need a restart of the API to pick up new configuration as we do not have the update mechanism for checking configuration updates enabled. 
 
 *The API must be restarted to get the new credentials*
+
+## Auth0 - Management Client Secret 
+
+Login to Auth0 and proceed to the tenant for the relevant environment. (dev, test, live)
+Proceed to "Applications > DertInfo - X Environment - API Client"
+
+![image](https://github.com/user-attachments/assets/848852be-3858-4415-b1a3-c20c337b8dac)
+
+Proceed into this API Client and Proceed all the way to the danger zone at the bottom. 
+
+Select to "Rotate Secret"
+
+![image](https://github.com/user-attachments/assets/02f65d30-a881-4491-81d8-fd25d3e6ff72)
+
+![image](https://github.com/user-attachments/assets/9cded42f-8fec-4d4c-9b6b-9991d87cd088)
+
+Once the secret is rotated scroll back to the top. Copy the secret and enter it into keyvault. 
+
+*The API will need to be restarted to pick up the changes. 
