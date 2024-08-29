@@ -74,3 +74,7 @@ Select to "Rotate Secret"
 Once the secret is rotated scroll back to the top. Copy the secret and enter it into keyvault. 
 
 *The API will need to be restarted to pick up the changes. 
+
+## Send Grid
+
+??? - Attempting to resolve with them as account frozen. (Could be a result of github scanning)
