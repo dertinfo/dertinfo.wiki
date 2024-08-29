@@ -21,3 +21,24 @@ The following are the secrets used in the application which we will rotate regul
 - Auth 0 Management Client Secret - to allow the API to update user information at [Auth0](https://auth0.com/)
 
 
+# Rotating Secrets (Staging & Production)
+
+To switch out the user for the database then we need to connect to the database using the admin credentials
+Proceed to execute the following on the database server to setup the new user. 
+Once complete we can update the values in key vault. 
+
+```
+# CREATE A NEW USER
+
+## Run against Server (master) as admin (sa)
+CREATE LOGIN your_login_name WITH PASSWORD = 'your_password'; 
+
+## Run against database as admin (sa)
+CREATE USER your_user_name FOR LOGIN your_login_name;
+ALTER ROLE db_datareader ADD MEMBER your_user_name;
+ALTER ROLE db_datawriter ADD MEMBER your_user_name;
+
+# CHANGE THE PASSWORD OF EXISTING USER
+## Run against Server (master) as admin (sa)
+ALTER LOGIN your_login_name WITH PASSWORD = 'new_password';
+```
