@@ -2,6 +2,8 @@
 
 DertInfo uses a number of third party services to support the offering and therefore there are connections to those services from both the operational plane (for example access tokens for the apps) and the management plane (the user that can log into that service and change settings etc.). In most cases the management plane is the dertinfo@gmail.com account & MFA.
 
+In many case instead of secrets we have assigned managed identity to the resources that access others and manage that access through Microsoft Entra.
+
 This document outlines what credentials and secrets that the system uses in order that we can be vigilant that those are not mistakenly added to source code or revealed. 
 
 ## Secrets
