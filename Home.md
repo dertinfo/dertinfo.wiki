@@ -26,6 +26,13 @@ Please refer to the individual workloads for the integrations.
 
 ![image](https://github.com/user-attachments/assets/bd69f549-5a24-43c9-beab-a7f10bcbf1ed)
 
+When running locally or in codespaces the following ports are used
 
-
-
+| Port | Service |
+| --- | -------|
+| 44000 | The Database |
+| 44100 | The API | 
+| 44200 | The Website | 
+| 44300 | The App |
+| 44400 | The Image Resizing function app |
+| 10000 | Azurite Blob Endpoint |
