@@ -37,7 +37,7 @@ This will run all workloads that your project depends upon and the workload itse
 
 When you need to do actual development work see the sections in the relevant README.md for the project as to how to run the individual workload locally. This will give you the shorted feedback look or hot reload capability depending on the workload that you're working with. 
 
-If you have any questions or would like more information in this documentation please raise an issue and we'll look to provide more information https://github.com/dertinfo/dertinfo/issues/new?assignees=&labels=documentation&projects=&template=documentation-update.md&title=%5BDocs%5D
+If you have any questions or would like more information in this documentation please raise an issue and we'll look to provide more information [Raise Documentation Issue](https://github.com/dertinfo/dertinfo/issues/new?assignees=&labels=documentation&projects=&template=documentation-update.md&title=%5BDocs%5D)
 
 
 
