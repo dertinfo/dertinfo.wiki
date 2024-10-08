@@ -1,5 +1,3 @@
-# Authentication - Identity and Access Tokens with Auth0
-
 This wiki page describes how we authenticate users for actions within the client application and the API. We use access tokens and identity token issued from Auth0 in order to authenticate a user to access certain areas of the "Website" of "App" when a user logs in they are presented the Auth0 login screen (aka Auth0 Lock) which allows the user to login (or signup)
 
 ![image](https://github.com/user-attachments/assets/5a606dd8-dd1b-4d22-a934-beff391d93d6)
