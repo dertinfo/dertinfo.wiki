@@ -82,7 +82,9 @@ This pipeline looks for changes in these folders and will rollout those changes 
 We hope to expand the infrastructure-as-code coverage in order that if DERTInfo as itself or a derivative would be useful for someone else then they should be able to create a fully working clone of the application in their own Azure hosting (and with a little work potentially other clouds through containerisation)
 
 
-## Once you're changes have been promoted to live via promotion by David Hall he will add a comment on the issue stating that it's been promoted and mention you using the @ mechanism so that you should be notified (depending on your settings)
+## Notification your changes are Live
+
+Once you're changes have been promoted to live via promotion by David Hall he will add a comment on the issue stating that it's been promoted and mention you using the @ mechanism so that you should be notified (depending on your settings)
 
 (As with all these things any advise on how we make this a better flow would be greatly appreciated )
 
