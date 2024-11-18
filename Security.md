@@ -6,7 +6,10 @@ We restrict access to the API to only the origins of the Web and App clients. Us
 
 This policy takes the url values from the appsettings.json file and applies those values as the origin. By default these are:
 
-- http://localhost:44200 (Web)
-- http://localhost:44300 (App)
+```
+"Cors": {
+    "AllowedOrigins": "http://localhost:44200,http://localhost:44300"
+  },
+```
 
 The staging and production settings are defined in AzureAppConfigurion which replaces these settings at runtime in the targeted environment. 
